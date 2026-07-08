@@ -20,8 +20,8 @@
 <details open> 
   <summary><h2>🎯 You might find these interesting</h2></summary>
   <ul>
-    <li>🚩 <a href="https://github.com/keremsener/PushSwap"><b>PushSwap</b></a> - A 42 school algorithmic project to sort data on a stack efficiently.</li>
-    <li>🎮 <a href="https://github.com/keremsener/Maze"><b>Maze</b></a> - A game development project exploring core mechanics and logic.</li>
+    <li>🚩 <a href="https://github.com/keremsener/FM-to-FIRESTORE"><b>Fm to Firestore</b></a> - Imports Football Manager player data from HTML to Firestore with multilingual support.</li>
+    <li>🎮 <a href="https://github.com/keremsener/Holly-s-Map"><b>Holly's Map</b></a> - A 2D journey across the globe with chapter-based adventures and handcrafted platforming levels.</li>
   </ul>
 </details>
 
